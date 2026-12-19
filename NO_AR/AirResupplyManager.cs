@@ -2,6 +2,9 @@ using System;
 using System.Collections.Generic;
 using NuclearOption.Networking;
 using UnityEngine;
+using System.Reflection;
+using Aeriicat_0_35;
+
 
 namespace NO_AR;
 
@@ -726,7 +729,10 @@ internal static class AirResupplyManager
     internal static void SetNeedsFuel(Aircraft aircraft, bool value)
     {
         if (aircraft != null)
-            aircraft.needsFuel = value;
+        {
+            ReflectionMethods.SetFieldValue("needsFuel", aircraft, value);
+
+        }
     }
     
     internal static float ApplyFuelToAircraft(Aircraft aircraft, float requestedLitres, float targetRatio)
@@ -1232,15 +1238,15 @@ internal static class AirResupplyManager
             
             foreach (var weapon in station.Weapons)
             {
-                if (weapon is not MountedCargo cargo || cargo.GetAmmoLoaded() <= 0 || weapon.info == null)
+                if (weapon is not MountedUnit cargo || cargo.GetAmmoLoaded() <= 0 || weapon.info == null)//CHANGE THIS IF RESUPPLY SHOULD NOT RESET JATO
                     continue;
                 
                 var amount = Mathf.Max(0f, weapon.info.massPerRound);
                 if (amount <= Epsilon)
                     continue;
                 
-                var isFuelCargo = cargo.cargo != null &&
-                                  string.Equals(cargo.cargo.code, "FUEL", StringComparison.OrdinalIgnoreCase);
+                var isFuelCargo = cargo.definition != null &&
+                                  string.Equals(cargo.definition.code, "FUEL", StringComparison.OrdinalIgnoreCase);
                 if (isFuelCargo)
                     fuelCargoLitres += amount;
                 else if (weapon.info.cargo && weapon.info.rearmGround) ammoKg += amount;

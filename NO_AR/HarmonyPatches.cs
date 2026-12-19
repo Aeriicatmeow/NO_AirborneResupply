@@ -2,6 +2,7 @@ using System;
 using System.Reflection;
 using HarmonyLib;
 using JetBrains.Annotations;
+using Mirage;
 using NuclearOption.Networking;
 using NuclearOption.UIStyleSystem;
 using TMPro;
@@ -39,7 +40,7 @@ internal static class HarmonyPatches
         AirResupplyNetworking.AttachNetworkLifecycle(__instance.Server, __instance.Client);
     }
     
-    [HarmonyPatch(typeof(NetworkManagerNuclearOption), nameof(NetworkManagerNuclearOption.ClientDisconnected))]
+    [HarmonyPatch(typeof(NetworkManagerNuclearOption), "ClientDisconnected")]
     [HarmonyPostfix]
     private static void NetworkManagerNuclearOption_ClientDisconnected_Postfix()
     {
@@ -48,14 +49,14 @@ internal static class HarmonyPatches
         AirResupplyNetworking.ResetClientProtocolState();
     }
     
-    [HarmonyPatch(typeof(NetworkMission), nameof(NetworkMission.ClientStarted))]
+    [HarmonyPatch(typeof(NetworkMission), "ClientStarted")]
     [HarmonyPostfix]
-    private static void NetworkMission_ClientStarted_Postfix(NetworkMission __instance)
+    private static void NetworkMission_ClientStarted_Postfix(NetworkClient ___client)
     {
-        AirResupplyNetworking.RegisterClientHandlers(__instance.client);
+        AirResupplyNetworking.RegisterClientHandlers(___client);
     }
     
-    [HarmonyPatch(typeof(FlightHud), nameof(FlightHud.Awake))]
+    [HarmonyPatch(typeof(FlightHud), "Awake")]
     [HarmonyPostfix]
     private static void FlightHud_Awake_Postfix(FlightHud __instance) => AirResupplyHud.OnFlightHudAwake(__instance);
     
@@ -63,11 +64,11 @@ internal static class HarmonyPatches
     [HarmonyPostfix]
     private static void FlightHud_SetAircraft_Postfix(FlightHud __instance, Aircraft aircraft) => AirResupplyHud.OnFlightHudSetAircraft(__instance, aircraft);
     
-    [HarmonyPatch(typeof(FlightHud), nameof(FlightHud.Update))]
+    [HarmonyPatch(typeof(FlightHud), "Update")]
     [HarmonyPostfix]
     private static void FlightHud_Update_Postfix() => AirResupplyHud.UpdateFrame();
     
-    [HarmonyPatch(typeof(FlightHud), nameof(FlightHud.OnDestroy))]
+    [HarmonyPatch(typeof(FlightHud), "OnDestroy")]
     [HarmonyPostfix]
     private static void FlightHud_OnDestroy_Postfix(FlightHud __instance) => AirResupplyHud.OnFlightHudDestroyed(__instance);
     
@@ -75,7 +76,7 @@ internal static class HarmonyPatches
     [HarmonyPostfix]
     private static void FuelGauge_RefreshSettings_Postfix(Aircraft ___aircraft, TextMeshProUGUI ___fuelLabel) => AirResupplyHud.OnFuelGaugeRefreshed(___aircraft, ___fuelLabel);
     
-    [HarmonyPatch(typeof(FuelGauge), nameof(FuelGauge.OnDestroy))]
+    [HarmonyPatch(typeof(FuelGauge), "OnDestroy")]
     [HarmonyPostfix]
     private static void FuelGauge_OnDestroy_Postfix(TextMeshProUGUI ___fuelLabel) =>
         AirResupplyHud.OnFuelGaugeDestroyed(___fuelLabel);

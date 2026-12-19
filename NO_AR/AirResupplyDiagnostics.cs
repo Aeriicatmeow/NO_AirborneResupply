@@ -1,3 +1,4 @@
+using Aeriicat_0_35;
 using System;
 using UnityEngine;
 
@@ -108,15 +109,16 @@ internal static class AirResupplyDiagnostics
                 if (weapon == null)
                     continue;
                 
-                var extra = weapon switch
+                var extra = weapon switch//Ok, I am making 4 data base queries. its still worthwhile cos gun has like 22 fields so it wouldnt be worthwhile getting all fields in my opinion.
+                                         //Should you want to change it, use the GetFields Method instead and interate to match them by name or something
                 {
                     Gun gun => $" | CurrentAmmo: {gun.GetCurrentAmmo()}" +
-                               $" | MagazineCapacity: {gun.magazineCapacity}" + $" | Magazines: {gun.magazines}" +
-                               $" | MaxMagazines: {gun.maxMagazines}" + $" | ReloadTimer: {gun.timeUntilReload:F2}",
-                    MountedMissile missile => $" | Fired: {missile.fired}" +
+                               $" | MagazineCapacity: {ReflectionMethods.GetField("magazineCapacity",gun)}" + $" | Magazines: {ReflectionMethods.GetField("magazines",gun)}" +
+                               $" | MaxMagazines: {ReflectionMethods.GetField("maxMagazines",gun)}" + $" | ReloadTimer: {ReflectionMethods.GetField("timeUntilReload",gun):F2}",
+                    MountedMissile missile => $" | Fired: {ReflectionMethods.GetField("fired",missile)}" +
                                               $" | Active: {missile.gameObject.activeSelf}",
-                    MissileLauncher launcher => $" | ReloadingAmmo: {launcher.reloadingAmmo}" +
-                                                $" | ReloadInProgress: {launcher.reloadInProgress}",
+                    MissileLauncher launcher => $" | ReloadingAmmo: {ReflectionMethods.GetField("reloadingAmmo",launcher)}" +
+                                                $" | ReloadInProgress: {ReflectionMethods.GetField("reloadInProgress",launcher)}",
                     _ => ""
                 };
                 

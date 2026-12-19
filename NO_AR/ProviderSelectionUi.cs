@@ -470,8 +470,9 @@ internal static class ProviderSelectionUi
         if (menu == null || !Views.TryGetValue(menu, out var view) || view.SummaryPanel == null ||
             view.SummaryRect == null || view.SummaryLabels == null || view.SummaryMultipliers == null ||
             view.SummaryValues == null) return;
-        
-        if (!_hasServerSettings || string.IsNullOrEmpty(view.JsonKey) || menu.previewAircraft == null)
+        //Note: All instances of "men.getcomponent<aircraft> were menu.previewAircraft
+        Aircraft previewAircraft = menu.GetComponent<Aircraft>();
+        if (!_hasServerSettings || string.IsNullOrEmpty(view.JsonKey) || previewAircraft == null)
         {
             view.SummaryPanel.SetActive(false);
             return;
@@ -486,7 +487,7 @@ internal static class ProviderSelectionUi
         
         var startingFuelRatio = Mathf.Clamp01(view.FuelLevel.value);
         var reserveRatio = preference.ReservePercent * 0.01f;
-        AirResupplyManager.GetProviderPreviewCapacity(menu.previewAircraft, startingFuelRatio, reserveRatio,
+        AirResupplyManager.GetProviderPreviewCapacity(previewAircraft, startingFuelRatio, reserveRatio,
             out var mainFuel, out var externalFuel, out var fuelCargo, out var ammoKg);
         if (_serverFuelEnabled)
         {
@@ -668,14 +669,14 @@ internal static class AirResupplySelectionInitializePatch
     [HarmonyPatch(typeof(AircraftSelectionMenu), nameof(AircraftSelectionMenu.Initialize))]
     [HarmonyPostfix]
     // ReSharper disable once InconsistentNaming
-    private static void Initialize_Postfix(AircraftSelectionMenu __instance)
+    private static void Initialize_Postfix(AircraftSelectionMenu __instance, Transform ___infoPanel, Button ___flyButton, Slider ___fuelLevel)
     {
         AirResupplyNetworking.TryShowProtocolWarning();
-        ProviderSelectionUi.OnMenuInitialised(__instance, __instance.infoPanel, __instance.flyButton,
-            __instance.fuelLevel);
+        ProviderSelectionUi.OnMenuInitialised(__instance, ___infoPanel, ___flyButton,
+            ___fuelLevel);
     }
     
-    [HarmonyPatch(nameof(AircraftSelectionMenu.SpawnPreview))]
+    [HarmonyPatch(typeof(AircraftSelectionMenu),"SpawnPreview")]
     [HarmonyPostfix]
     // ReSharper disable once InconsistentNaming
     private static void SpawnPreview_Postfix(AircraftSelectionMenu __instance)
@@ -691,7 +692,7 @@ internal static class AirResupplySelectionInitializePatch
         ProviderSelectionUi.SendCurrentPreference(__instance);
     }
     
-    [HarmonyPatch(nameof(AircraftSelectionMenu.OnDestroy))]
+    [HarmonyPatch(typeof(AircraftSelectionMenu),"OnDestroy")]
     [HarmonyPostfix]
     // ReSharper disable once InconsistentNaming
     private static void OnDestroy_Postfix(AircraftSelectionMenu __instance)
@@ -699,7 +700,7 @@ internal static class AirResupplySelectionInitializePatch
         ProviderSelectionUi.OnMenuDestroyed(__instance);
     }
     
-    [HarmonyPatch(nameof(AircraftSelectionMenu.UpdateReadouts))]
+    [HarmonyPatch(typeof(AircraftSelectionMenu),"UpdateReadouts")]
     [HarmonyPostfix]
     // ReSharper disable once InconsistentNaming
     private static void UpdateReadouts_Postfix(AircraftSelectionMenu __instance)

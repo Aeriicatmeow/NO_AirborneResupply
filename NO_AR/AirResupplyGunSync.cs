@@ -1,4 +1,5 @@
 using UnityEngine;
+using Aeriicat_0_35;
 
 namespace NO_AR;
 
@@ -30,14 +31,14 @@ internal static class AirResupplyGunSync
         
         // Vanilla in Gun.Rearm() incorrectly takes full capacity including loaded magazine, instead of only counting
         // reserve magazines here
-        var capacity = gun.magazineCapacity;
+        int capacity = (int)ReflectionMethods.GetFieldValue("magazineCapacity", gun);//Capacity <- gun.magazineCapacity
         if (capacity > 0)
         {
             var reserves = desired > 0 ? (desired - 1) / capacity : 0;
-            reserves = Mathf.Clamp(reserves, 0, Mathf.Max(0, gun.maxMagazines));
-            gun.magazines = reserves;
-            gun.bulletsLoaded = desired - reserves * capacity;
-            gun.timeUntilReload = 0f;
+            reserves = Mathf.Clamp(reserves, 0, Mathf.Max(0, (int)ReflectionMethods.GetFieldValue("maxMagazines",gun)));
+            ReflectionMethods.SetFieldValue("magazines", gun, reserves);//gun.magazines <- reserves
+            ReflectionMethods.SetFieldValue("bulletsLoaded", gun, desired - reserves * capacity);//gun.bulletsLoaded <- desired - reserves * capacity
+            ReflectionMethods.SetFieldValue("timeUntilReload", gun,0f);//gun.timeUntilReload <- 0f
             gun.ReportReloading(false);
         }
         

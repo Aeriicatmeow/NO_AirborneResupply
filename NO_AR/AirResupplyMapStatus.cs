@@ -192,7 +192,7 @@ internal static class AirResupplyMapStatusUpdatePatch
         AirResupplyMapStatus.UpdateIcon(__instance, mapInverseScale, mapMaximized);
     }
     
-    [HarmonyPatch(nameof(UnitMapIcon.OnRemoveIcon))]
+    [HarmonyPatch(typeof(UnitMapIcon),"OnRemoveIcon")]
     [HarmonyPrefix]
     // ReSharper disable once InconsistentNaming
     private static void OnRemoveIcon_Prefix(UnitMapIcon __instance)
