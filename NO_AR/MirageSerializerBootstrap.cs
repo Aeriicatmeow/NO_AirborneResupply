@@ -17,7 +17,9 @@ internal static class MirageSerializerBootstrap
     internal static void Initialise()
     {
         if (_initialised)
+        {
             return;
+        }
         
         _initialised = true;
         try

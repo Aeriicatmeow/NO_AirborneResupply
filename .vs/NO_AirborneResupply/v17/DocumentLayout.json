@@ -6,23 +6,7 @@
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\8.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F162D028-949C-4089-840B-2276453C377E}|NO_AR\\NO_AirborneResupply.csproj|c:\\users\\neran\\source\\repos\\no_airborneresupply\\no_ar\\no_airborneresupply.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{F162D028-949C-4089-840B-2276453C377E}|NO_AR\\NO_AirborneResupply.csproj|solutionrelative:no_ar\\no_airborneresupply.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\neran\\source\\repos\\MirageStandalone\\Mirage.CodeGen\\Weaver\\SerializeFunctionBase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F162D028-949C-4089-840B-2276453C377E}|NO_AR\\NO_AirborneResupply.csproj|c:\\users\\neran\\source\\repos\\no_airborneresupply\\no_ar\\airresupplymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F162D028-949C-4089-840B-2276453C377E}|NO_AR\\NO_AirborneResupply.csproj|solutionrelative:no_ar\\airresupplymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F162D028-949C-4089-840B-2276453C377E}|NO_AR\\NO_AirborneResupply.csproj|c:\\users\\neran\\source\\repos\\no_airborneresupply\\no_ar\\providerselectionui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F162D028-949C-4089-840B-2276453C377E}|NO_AR\\NO_AirborneResupply.csproj|solutionrelative:no_ar\\providerselectionui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F162D028-949C-4089-840B-2276453C377E}|NO_AR\\NO_AirborneResupply.csproj|c:\\users\\neran\\source\\repos\\no_airborneresupply\\no_ar\\airresupplydiagnostics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F162D028-949C-4089-840B-2276453C377E}|NO_AR\\NO_AirborneResupply.csproj|solutionrelative:no_ar\\airresupplydiagnostics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\Mirage.CodeGen\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -30,22 +14,6 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\neran\\source\\repos\\MirageStandalone\\Mirage.CodeGen\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F162D028-949C-4089-840B-2276453C377E}|NO_AR\\NO_AirborneResupply.csproj|c:\\users\\neran\\source\\repos\\no_airborneresupply\\no_ar\\reflectionmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F162D028-949C-4089-840B-2276453C377E}|NO_AR\\NO_AirborneResupply.csproj|solutionrelative:no_ar\\reflectionmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F162D028-949C-4089-840B-2276453C377E}|NO_AR\\NO_AirborneResupply.csproj|c:\\users\\neran\\source\\repos\\no_airborneresupply\\no_ar\\airresupplygunsync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F162D028-949C-4089-840B-2276453C377E}|NO_AR\\NO_AirborneResupply.csproj|solutionrelative:no_ar\\airresupplygunsync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F162D028-949C-4089-840B-2276453C377E}|NO_AR\\NO_AirborneResupply.csproj|c:\\users\\neran\\source\\repos\\no_airborneresupply\\no_ar\\airresupplymapstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F162D028-949C-4089-840B-2276453C377E}|NO_AR\\NO_AirborneResupply.csproj|solutionrelative:no_ar\\airresupplymapstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F162D028-949C-4089-840B-2276453C377E}|NO_AR\\NO_AirborneResupply.csproj|c:\\users\\neran\\source\\repos\\no_airborneresupply\\no_ar\\harmonypatches.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F162D028-949C-4089-840B-2276453C377E}|NO_AR\\NO_AirborneResupply.csproj|solutionrelative:no_ar\\harmonypatches.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -55,16 +23,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -75,73 +35,33 @@
               "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\8.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
               "ViewState": "AQIAAPEAAAAAAAAAAAAewAkBAAAEAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2026-12-19T15:42:56.478Z",
+              "WhenOpened": "2026-12-19T19:06:25.229Z",
               "EditorCaption": ""
             },
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "SerializeFunctionBase.cs",
               "DocumentMoniker": "C:\\Users\\neran\\source\\repos\\MirageStandalone\\Mirage.CodeGen\\Weaver\\SerializeFunctionBase.cs",
               "RelativeDocumentMoniker": "..\\MirageStandalone\\Mirage.CodeGen\\Weaver\\SerializeFunctionBase.cs",
               "ToolTip": "C:\\Users\\neran\\source\\repos\\MirageStandalone\\Mirage.CodeGen\\Weaver\\SerializeFunctionBase.cs",
               "RelativeToolTip": "..\\MirageStandalone\\Mirage.CodeGen\\Weaver\\SerializeFunctionBase.cs",
-              "ViewState": "AQIAAF0AAAAAAAAAAAAAAAAAAAAAAAAA",
+              "ViewState": "AQIAAGAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T15:22:03.533Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ProviderSelectionUi.cs",
-              "DocumentMoniker": "C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\NO_AR\\ProviderSelectionUi.cs",
-              "RelativeDocumentMoniker": "NO_AR\\ProviderSelectionUi.cs",
-              "ToolTip": "C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\NO_AR\\ProviderSelectionUi.cs",
-              "RelativeToolTip": "NO_AR\\ProviderSelectionUi.cs",
-              "ViewState": "AQIAAB4BAAAAAAAAAAASwDUBAAAwAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T01:26:55.766Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "AirResupplyManager.cs",
-              "DocumentMoniker": "C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\NO_AR\\AirResupplyManager.cs",
-              "RelativeDocumentMoniker": "NO_AR\\AirResupplyManager.cs",
-              "ToolTip": "C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\NO_AR\\AirResupplyManager.cs",
-              "RelativeToolTip": "NO_AR\\AirResupplyManager.cs",
-              "ViewState": "AQIAAC0AAAAAAAAAAAAYwCAAAAAjAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T02:33:32.8Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "NO_AirborneResupply.csproj",
-              "DocumentMoniker": "C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\NO_AR\\NO_AirborneResupply.csproj",
-              "RelativeDocumentMoniker": "NO_AR\\NO_AirborneResupply.csproj",
-              "ToolTip": "C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\NO_AR\\NO_AirborneResupply.csproj",
-              "RelativeToolTip": "NO_AR\\NO_AirborneResupply.csproj",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAdAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-19T13:38:38.862Z",
+              "WhenOpened": "2026-12-19T15:22:03.533Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "AirResupplyDiagnostics.cs",
-              "DocumentMoniker": "C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\NO_AR\\AirResupplyDiagnostics.cs",
-              "RelativeDocumentMoniker": "NO_AR\\AirResupplyDiagnostics.cs",
-              "ToolTip": "C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\NO_AR\\AirResupplyDiagnostics.cs",
-              "RelativeToolTip": "NO_AR\\AirResupplyDiagnostics.cs",
-              "ViewState": "AQIAAGEAAAAAAAAAAAAcwHUAAABXAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T13:06:56.773Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\Mirage.CodeGen\\Program.cs",
               "RelativeDocumentMoniker": "Mirage.CodeGen\\Program.cs",
@@ -149,11 +69,12 @@
               "RelativeToolTip": "Mirage.CodeGen\\Program.cs",
               "ViewState": "AQIAACMAAAAAAAAAAAAiwEYAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T15:05:47.388Z"
+              "WhenOpened": "2026-12-19T15:05:47.388Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\neran\\source\\repos\\MirageStandalone\\Mirage.CodeGen\\Program.cs",
               "RelativeDocumentMoniker": "..\\MirageStandalone\\Mirage.CodeGen\\Program.cs",
@@ -161,55 +82,8 @@
               "RelativeToolTip": "..\\MirageStandalone\\Mirage.CodeGen\\Program.cs",
               "ViewState": "AQIAAD4AAAAAAAAAAAAiwGUAAAAJAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T15:12:00.891Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ReflectionMethods.cs",
-              "DocumentMoniker": "C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\NO_AR\\ReflectionMethods.cs",
-              "RelativeDocumentMoniker": "NO_AR\\ReflectionMethods.cs",
-              "ToolTip": "C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\NO_AR\\ReflectionMethods.cs",
-              "RelativeToolTip": "NO_AR\\ReflectionMethods.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T12:30:40.688Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "AirResupplyGunSync.cs",
-              "DocumentMoniker": "C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\NO_AR\\AirResupplyGunSync.cs",
-              "RelativeDocumentMoniker": "NO_AR\\AirResupplyGunSync.cs",
-              "ToolTip": "C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\NO_AR\\AirResupplyGunSync.cs",
-              "RelativeToolTip": "NO_AR\\AirResupplyGunSync.cs",
-              "ViewState": "AQIAACkAAAAAAAAAAIBZwAEAAAAUAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T02:28:58.678Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "AirResupplyMapStatus.cs",
-              "DocumentMoniker": "C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\NO_AR\\AirResupplyMapStatus.cs",
-              "RelativeDocumentMoniker": "NO_AR\\AirResupplyMapStatus.cs",
-              "ToolTip": "C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\NO_AR\\AirResupplyMapStatus.cs",
-              "RelativeToolTip": "NO_AR\\AirResupplyMapStatus.cs",
-              "ViewState": "AQIAAKsAAAAAAAAAAAASwMIAAAA2AAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T02:27:37.306Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "HarmonyPatches.cs",
-              "DocumentMoniker": "C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\NO_AR\\HarmonyPatches.cs",
-              "RelativeDocumentMoniker": "NO_AR\\HarmonyPatches.cs",
-              "ToolTip": "C:\\Users\\neran\\source\\repos\\NO_AirborneResupply\\NO_AR\\HarmonyPatches.cs",
-              "RelativeToolTip": "NO_AR\\HarmonyPatches.cs",
-              "ViewState": "AQIAAB4AAAAAAAAAAADgvzMAAAArAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-19T02:22:32.505Z"
+              "WhenOpened": "2026-12-19T15:12:00.891Z",
+              "EditorCaption": ""
             }
           ]
         }
